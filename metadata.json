@@ -1,0 +1,5 @@
+{
+  "name": "Email Signature Generator 2 Mobile Phone",
+  "description": "A user-friendly tool to create professional email signatures with an attached image. Users can input their details, see a live preview, and copy the final signature to their clipboard to use in any email client.",
+  "requestFramePermissions": []
+}
